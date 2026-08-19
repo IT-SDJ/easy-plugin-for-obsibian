@@ -1,0 +1,11 @@
+{
+	"id": "easy-plugin",
+	"name": "Easy Plugin",
+	"version": "0.0.1",
+	"minAppVersion": "1.0.0",
+	"description": "Make some small tools to facilitate people's use of Obsidian",
+	"author": "ZERONE",
+	"authorUrl": "http://blog.number01.cn/",
+	"fundingUrl": "",
+	"isDesktopOnly": false
+}
